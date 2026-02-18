@@ -1,0 +1,16 @@
+{
+  "mappings": [
+    "/content/69955ea22029413688deb0f3/language-masters/en:/",
+    "/content/69955ea22029413688deb0f3/language-masters/en/:/",
+    "/content/69955ea22029413688deb0f3/language-masters/en/:/en/",
+    "/content/69955ea22029413688deb0f3/configuration:/.helix/config.json",
+    "/content/69955ea22029413688deb0f3/metadata:/metadata.json",
+    "/content/69955ea22029413688deb0f3/redirects:/redirects.json",
+    "/content/69955ea22029413688deb0f3/placeholders:/placeholders.json",
+    "/content/69955ea22029413688deb0f3/custom-events:/custom-events.json"
+  ],
+  "includes": [
+    "/content/69955ea22029413688deb0f3/",
+    "/content/dam/69955ea22029413688deb0f3/"
+  ]
+}
